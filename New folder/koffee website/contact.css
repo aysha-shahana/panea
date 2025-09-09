@@ -1,0 +1,163 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.section-1{
+   background-image: url(images/1.webp);
+   height: 750px;
+background-size: cover;
+   background-repeat: no-repeat;
+}
+
+.logo{
+    width: 150px;
+    height: 150px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.options{
+    list-style: none;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    color: white; 
+}
+
+.top-text{
+    color: white;
+    margin-top: 150PX;
+    margin-left: 110PX;
+    font-size: 12px;
+    
+}
+
+.top-text h3{
+    font-size: 35px;
+    
+}
+
+.cntct-dtls{
+    
+    width: 1000px;
+    height: 70px;
+    text-align: center;
+}
+
+.cntct-dtls{
+    color: rgb(69, 16, 16);
+}
+
+.map{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px; 
+}
+
+.blog{
+    font-size: 40px;
+    text-align: center;
+    font-family: 'Lucida Sans',cursive;
+    color: rgba(0, 0, 0, 0.742);
+}
+
+.blog-txt{
+    font-size: 18px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.579);
+    font-family:'Calibri';
+}
+
+input{
+    height: 30px;
+    width: 1150px;
+    margin-left: 100px;
+    padding: 8px;
+}
+
+textarea{
+    height: 60px;
+    width: 1150px;
+    margin-left: 100px;
+    padding: 8px;
+}
+
+.footer{
+    display: flex;
+     justify-content: center;
+     gap: 40px;
+    background-color:rgb(62, 59, 59);
+    height: 350px;
+}
+
+.ftr-txts{
+    font-family:'Calibri';
+    color:white;
+}
+
+.ftr-txts h4{
+    font-size: 27px;
+}
+
+.email{ 
+    width: 220px;
+    height: 30px;
+    margin-left: 0px;
+    background: transparent;   
+}
+
+.final{
+    background-color: rgb(82, 49, 49);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    margin: 0;
+}
+
+.btn{
+    margin-top: 60px;
+    padding: 2px;
+    width: 150px;
+   height: 45px;
+   color: rgb(76, 17, 17);
+   font-weight: bold;
+   font-size: 16px;
+   font-family: Arial;
+}
+
+.btn:hover{
+    margin-top: 60px;
+    padding: 2px;
+    width: 150px;
+   height: 45px;
+   color:white;
+   background-color: rgb(76, 17, 17) ;
+   font-weight: bold;
+   font-size: 16px;
+   font-family: Arial;
+   border: none;
+}
+
+.read{
+    width: 130px;
+    height: 37px;
+    background-color: rgb(102, 32, 32);
+    color: white;
+    border: none;
+    margin-left: 600px;
+}
+
+.read:hover{
+    width: 130px;
+    height: 37px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+

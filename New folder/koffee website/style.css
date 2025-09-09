@@ -1,0 +1,229 @@
+body{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.section-1{
+   background-image: url(images/1.webp);
+   height: 750px;
+ background-size: cover;
+   background-repeat: no-repeat;
+}
+
+.logo{
+    width: 150px;
+    height: 150px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+} 
+
+.options{
+    list-style: none;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    color: white;  
+}
+
+.top-text{
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 450px;
+}
+
+.wlcm{
+    font-size: 40px;
+    font-family:'Georgia';
+    margin-bottom: -40px;
+}
+
+.live{
+    font-size: 57px;
+    font-family: 'Gill Sans';
+    margin-bottom: 30px;
+}
+
+.lorem-txt{
+    font-size: 15px;
+    margin-bottom: -10px;
+   
+}
+
+.btn{
+    margin-top: 60px;
+    padding: 2px;
+    width: 150px;
+   height: 45px;
+   color: rgb(76, 17, 17);
+   font-weight: bold;
+   font-size: 16px;
+   font-family: Arial;
+}
+
+.btn:hover{
+    margin-top: 60px;
+    padding: 2px;
+    width: 150px;
+   height: 45px;
+   color:white;
+   background-color: rgb(76, 17, 17) ;
+   font-weight: bold;
+   font-size: 16px;
+   font-family: Arial;
+   border: none;
+}
+
+.tbl-dtls{
+    border: inset;
+    border: none;
+    width: 1345px;
+    height: 55px;
+    text-align: center;
+}
+.hover-efct{
+    color: black;
+}
+
+.hover-efct:hover{
+    color: white;
+}
+
+
+
+
+
+
+
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.about-head{
+    font-size: 34px;
+    font-family: 'Lucida Sans',cursive;
+    color: rgba(0, 0, 0, 0.696);
+
+}
+
+.about-txt{
+    font-size: 18px;
+    font-family:'Calibri';
+    color: rgba(0, 0, 0, 0.579);
+}
+
+.read{
+    width: 130px;
+    height: 37px;
+    background-color: rgb(102, 32, 32);
+    color: white;
+    border: none;
+}
+
+.read:hover{
+    width: 130px;
+    height: 37px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.blog{
+    font-size: 40px;
+    text-align: center;
+   font-family: 'Lucida Sans',cursive;
+    color: rgba(0, 0, 0, 0.742);
+}
+
+
+.blog-txt{
+    font-size: 18px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.579);
+    font-family:'Calibri';
+
+}
+
+.card-1{
+    
+    width: 300px;
+    background-color: rgba(250, 235, 215, 0.467);
+    border: ridge;
+    font-family:'Calibri';
+
+}
+
+.image{
+    width: 300px;
+}
+
+
+.details{
+    color: rgba(0, 0, 0, 0.579);
+    text-align: center;
+}
+.details h4{
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.details a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.579); 
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+
+    
+}
+
+.footer{
+
+    display: flex;
+     justify-content: center;
+     gap: 40px;
+    background-color:rgb(62, 59, 59);
+    height: 350px;
+    
+}
+
+.ftr-txts{
+    font-family:'Calibri';
+    color:white;
+   
+
+}
+
+.ftr-txts h4{
+    font-size: 27px;
+}
+
+input{
+    width: 220px;
+    height: 30px;
+    background: transparent;
+}
+
+.final{
+    background-color: rgb(82, 49, 49);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    margin: 0;
+}

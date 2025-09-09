@@ -1,0 +1,59 @@
+.loginpage{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    color: white;
+
+}
+.loginimg{
+    width: 400px;
+    height: 400px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    
+}
+
+.login{
+    background-color:#63a9d4;
+    width: 360px;
+    height: 360px;
+    text-align: center;
+    padding: 20px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.text{
+    margin-right: 149px;
+}
+
+.box{
+    width: 210px;
+    height: 25px;
+    border: none;
+    border-radius: 3px;
+
+}
+
+.login2{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.btn{
+    width: 210px;
+    height: 25px;
+    border: none;
+    border-radius: 3px;
+    
+}
+
+.logintxt{
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.link{
+    color: whitesmoke;
+}

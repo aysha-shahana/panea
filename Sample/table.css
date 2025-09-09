@@ -1,0 +1,62 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(247, 208, 214);
+    margin-top: 50px;
+    text-align: center;
+}
+
+.skincare {
+  width: 600px;
+  margin: 40px;
+  padding: 30px;
+
+}
+
+.heading p{
+    color: black;
+    font-size: 23px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+
+.heading h3{
+    font-size: 24px;
+    color: rgb(231, 154, 167);
+}
+
+
+
+#headclr{
+    background-color: rgb(233, 132, 149);
+    color: white;
+    font-family: sans-serif;
+}
+
+table{
+    width: 700px;
+    height: 450px;
+    border-spacing: 10px;
+    border-collapse: collapse;
+    
+    
+}
+
+.main-section tr{
+      margin-top: 40px;
+      padding: 50px;
+}
+
+.image{
+    width: 70px;
+    height: 40px;
+}
+.button2{
+    background-color: red;
+}
+.button2:hover{
+    background-color: green;
+    
+     
+}

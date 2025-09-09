@@ -1,0 +1,86 @@
+
+
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+
+.line{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    width: 150px;    
+}
+
+
+.line1{
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    width: 800px;
+}
+
+.cust{
+    background-color: rgb(223, 233, 230);
+    border-radius: 30px;
+    width: 230px;
+    padding: 10px;
+    text-align: center;
+    
+}
+
+.order{
+    background-color: rgb(223, 233, 230);
+    border-radius: 30px;
+    width: 150px;
+    padding: 9px;
+    text-align: center;
+}
+
+
+.bigtable{
+    width: 700px;
+    height: 400px;
+    border-spacing: 10px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.dlvry{
+    background-color: rgb(223, 233, 230);
+    border-radius: 30px;
+    width: 170px;
+    padding: 9px;
+    text-align: center;
+}
+
+.smalltable{
+    width: 350px;
+    height: 100px;
+    border-spacing: 10px;
+    border-collapse: collapse;
+}
+
+.notes{
+    background-color: rgb(223, 233, 230);
+    border-radius: 30px;
+    width: 70px;
+    padding: 9px;
+    text-align: center;
+}
+.notearea{
+    border-radius: 50px;
+    height: 100px;
+    width: 300px;
+}
+
+.last{
+    display: flex;
+    justify-content: space-between;
+}
+
+

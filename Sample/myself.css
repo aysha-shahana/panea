@@ -1,0 +1,39 @@
+.body{
+    margin-left: 500px;
+    margin-top: 150px;
+    color: white;
+}
+
+.profile{
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.bckgrnd-img{
+   background-image: url(images/download\ \(24\).jpg);
+    background-repeat: no-repeat;
+    width: 400px;
+    height: 400px;
+padding-left: 30px;
+padding-top: 40px;
+border-radius: 10px;
+}
+
+.bckgrnd-img img{
+    width: 100px;
+    height: 100px;
+    margin-left: 30px;
+    border-radius: 3px;
+   
+}
+.bckgrnd-img p{
+ padding-left:20px;
+ padding-right: 30px;
+}
+#profile-img{
+    padding-left: 110px;
+}
+.name{
+    padding-left: 90px;
+}

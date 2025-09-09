@@ -1,0 +1,80 @@
+body{
+    background-color: rgb(24, 135, 209);
+   
+    
+    flex-wrap: wrap;
+}
+
+.container{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img{
+    width: 250px;
+    height: 150px;
+    margin-left: 0px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.food{
+    color: white;
+    font-size: 12px;
+    background-color: orange;
+    margin-left:20px;
+    margin-top: 10px;
+    width: 50px;
+    height: 20px;
+
+    padding-left: 7px;
+padding-top: 6px;
+border-radius: 13px;
+
+}
+.name{
+    color: black;
+    font-size: 16px;
+    margin-left: 20px;
+    margin-top: 2PX;
+}
+.text{
+    color: black;
+    margin-left: 20px;
+    margin-top: -15PX;
+    font-size: 9px;
+    font-family:sans-serif;
+    
+}
+
+.card1{
+    background-color: white;
+    width: 250px;
+    height: 350px;
+border-radius: 10px;
+margin-left: 20px;
+}
+
+.profile{
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    border-radius: 50px;
+}
+
+.person{
+    color: black;
+    font-size: 8px;
+    margin-left: 45px;
+    margin-top: -21PX;
+    font-family:Georgia;
+}
+
+.person1{
+    margin-top: -13px;
+    font-size: 8px;
+    margin-left: 45px;
+}
+
+.food:hover{
+    background-color: darkgrey ;
+}

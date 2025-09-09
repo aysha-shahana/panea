@@ -1,0 +1,31 @@
+.body{
+    margin-left: 150px;
+  
+
+}
+
+.mainhead{
+    font-size: 30px;
+  font-style: normal;
+}
+
+.subhead{
+    color: black;
+    background-color: rgba(128, 128, 128, 0.39);
+    font-size: 15px;
+    width: 700px;
+    padding: 8px;
+    padding-left: 22px;
+    font-style: italic;
+    border-radius: 18px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.minihead{
+    background-color: rgba(128, 128, 128, 0.39);
+    width: 700px;
+    padding: 3px;
+   
+}   
+.bold{
+ font-weight: 800;
+}

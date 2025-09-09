@@ -1,0 +1,163 @@
+.chart{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 30px;
+
+}
+
+.low{
+    height: 50px;
+    width: 50px;
+    background-color: orange;
+
+}
+
+.avg{
+    height: 50px;
+    width: 50px;
+    background-color: red;
+
+}
+
+.full{
+    height: 50px;
+    width: 50px;
+    background-color: green;
+
+}
+
+
+
+.clr{
+    background: linear-gradient(green);
+    width: 50px;
+    height: 40px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+   
+
+}
+
+.clr1{
+    background: linear-gradient(red);
+    width: 50px;
+    height: 30px;
+   
+
+}
+
+.clr2{
+    background: linear-gradient(orange);
+    height: 80px;
+    width: 50px;
+   
+}
+
+.clr3{
+    background: linear-gradient(green);
+    width: 50px;
+    height: 25px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+   
+
+}
+
+.clr4{
+    background: linear-gradient(red);
+    width: 50px;
+    height:40px;
+   
+
+}
+
+.clr5{
+    background: linear-gradient(orange);
+    height: 70px;
+    width: 50px;
+   
+}
+
+.clr6{
+    background: linear-gradient(green);
+    width: 50px;
+    height: 40px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+   
+
+}
+
+.clr7{
+    background: linear-gradient(red);
+    width: 50px;
+    height: 70px;
+   
+
+}
+
+.clr8{
+    background: linear-gradient(orange);
+    height: 120px;
+    width: 50px;
+   
+}
+
+.clr9{
+    background: linear-gradient(green);
+    width: 50px;
+    height: 70px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+   
+
+}
+
+.clr10{
+    background: linear-gradient(red);
+    width: 50px;
+    height: 100px;
+   
+
+}
+
+.clr11{
+    background: linear-gradient(orange);
+    height: 150px;
+    width: 50px;
+   
+}
+
+.clr12{
+    background: linear-gradient(green);
+    width: 50px;
+    height: 60px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+   
+
+}
+
+.clr13{
+    background: linear-gradient(red);
+    width: 50px;
+    height: 120px;
+   
+
+}
+
+.clr14{
+    background: linear-gradient(orange);
+    height: 40px;
+    width: 50px;
+   
+}
+
+
+
+
+
+
+
+
